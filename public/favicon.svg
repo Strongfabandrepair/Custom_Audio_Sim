@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="55%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <radialGradient id="cone" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="65%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </radialGradient>
+    <radialGradient id="cap" cx="42%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="48%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Rounded obsidian badge -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#bg)" stroke="url(#ring)" stroke-width="2.5"/>
+
+  <!-- Outer acoustic wave arcs (XR spatial sound) -->
+  <path d="M12.5 22.5C9.8 28.4 9.8 35.6 12.5 41.5" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round" opacity="0.85"/>
+  <path d="M51.5 22.5C54.2 28.4 54.2 35.6 51.5 41.5" stroke="#6366f1" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- Cast basket mounting bolts -->
+  <circle cx="32" cy="10.5" r="1.5" fill="#94a3b8"/>
+  <circle cx="32" cy="53.5" r="1.5" fill="#94a3b8"/>
+  <circle cx="17" cy="17" r="1.4" fill="#64748b"/>
+  <circle cx="47" cy="17" r="1.4" fill="#64748b"/>
+  <circle cx="17" cy="47" r="1.4" fill="#64748b"/>
+  <circle cx="47" cy="47" r="1.4" fill="#64748b"/>
+
+  <!-- Subwoofer rubber surround -->
+  <circle cx="32" cy="32" r="18.5" fill="#0b1120" stroke="url(#ring)" stroke-width="3"/>
+
+  <!-- Carbon cone body -->
+  <circle cx="32" cy="32" r="14.2" fill="url(#cone)" stroke="#475569" stroke-width="1"/>
+  <circle cx="32" cy="32" r="10.5" stroke="#22d3ee" stroke-width="0.9" stroke-dasharray="3 2.5" opacity="0.55"/>
+
+  <!-- Center glowing dust cap -->
+  <circle cx="32" cy="32" r="6.8" fill="url(#cap)" stroke="#e0f2fe" stroke-width="1.2"/>
+  <ellipse cx="29.8" cy="29.6" rx="2.1" ry="1.2" transform="rotate(-25 29.8 29.6)" fill="#ffffff" opacity="0.72"/>
+</svg>

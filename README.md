@@ -1,8 +1,40 @@
-# Bass Master XR — Spatial 3D Car Audio & SPL Competition Simulator
+<div align="center">
+  <img src="public/logo.png" alt="Bass Master XR Logo" width="128" height="128" />
 
-A high-fidelity, spatial 3D car audio custom build and dB Drag SPL competition simulator built with **React**, **TypeScript**, **Three.js / React Three Fiber**, **WebXR (`@react-three/xr`)**, and a real-time **Web Audio API HRTF 3D Spatial Sound Engine**.
+  # Bass Master XR — Spatial 3D Car Audio & SPL Competition Simulator
 
-Design custom trunk builds, tune enclosure acoustics, test live sub-bass excursion and cabin resonance, and roll into a packed night-time SPL Competition Arena—on **Desktop** or natively in **Meta Quest 3 VR & Color Passthrough Mixed Reality** at 90Hz.
+  **Build custom 3D car audio trunk rigs, tune enclosure acoustics & cabin resonance, feel real-time HRTF spatial bass, and compete in a roaring night-time SPL Competition Arena — on Desktop or natively in Meta Quest 3 VR & Color Passthrough Mixed Reality.**
+
+  ![Three.js](https://img.shields.io/badge/Three.js-0.169-black?style=flat-square&logo=threedotjs)
+  ![React Three Fiber](https://img.shields.io/badge/React_Three_Fiber-v8-0ea5e9?style=flat-square&logo=react)
+  ![WebXR](https://img.shields.io/badge/Meta_Quest_3-WebXR_90Hz-6366f1?style=flat-square&logo=meta)
+  ![TypeScript](https://img.shields.io/badge/TypeScript-5.5-3178c6?style=flat-square&logo=typescript)
+  ![Web Audio API](https://img.shields.io/badge/Audio-HRTF_Spatial_3D-22d3ee?style=flat-square)
+</div>
+
+---
+
+## Screenshots & What to Expect
+
+### Pro Custom Audio Garage Bay & Live Sound Console
+Inspect sculpted metallic-clearcoat vehicles on an audio-reactive hydraulic lift turntable, open trunks & doors, customize paint and LEDs, switch between Sealed / Ported / 4th-Order Bandpass acoustics, and pump live bass tracks while watching subwoofer cones physically oscillate.
+
+![Pro Custom Audio Garage Bay](docs/screenshots/garage-bay.png)
+
+### Night-Time SPL Competition Arena
+Roll into the metered dB Drag lane beneath sweeping volumetric truss spotlights and a live **LED Jumbotron SPL Scoreboard** displaying 7-segment dB readings, Peak Hold, and a 32-band RTA spectrum analyzer alongside rival demo vehicles, a drag staging tree, and a reacting crowd. Push past 114.5+ dB to trigger the 56-shard 3D **Glass Breaker** windshield shatter!
+
+![Night-Time SPL Competition Arena](docs/screenshots/spl-competition-arena.png)
+
+### 3D Car Audio Shop & In-World Quest 3 Spatial Kiosk
+Browse 16 pro components with a live 3D turntable inspector and instant trunk installation. On Meta Quest 3, use the floating curved **3D Spatial Control Kiosk** beside the car with controller rays or hand tracking without ever taking off your headset.
+
+![Pro Car Audio Shop & Spatial VR Kiosk](docs/screenshots/audio-shop-3d.png)
+
+### Career Telemetry & Achievements
+Track your career SPL records, competition earnings, lane run history, and unlock rarity-tiered badges including **Decibel Demon**, **Bass God**, **Spark Show**, and **Glass Breaker**.
+
+![Career Statistics & Achievements](docs/screenshots/career-achievements.png)
 
 ---
 

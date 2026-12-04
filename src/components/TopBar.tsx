@@ -163,11 +163,11 @@ export default function TopBar() {
         {/* Left: Brand Badge + Live Venue Pill */}
         <div className="flex items-center gap-2.5 min-w-0">
           <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-cyan-400 via-sky-500 to-indigo-600 p-[1px] shadow-[0_0_18px_rgba(34,211,238,0.45)]">
-              <div className="w-full h-full rounded-[11px] bg-slate-950/90 flex items-center justify-center">
-                <Volume2 className="w-4 h-4 text-cyan-300" />
-              </div>
-            </div>
+            <img
+              src="/logo.png"
+              alt="Bass Master XR Logo"
+              className="w-9 h-9 rounded-xl object-cover ring-1 ring-cyan-400/50 shadow-[0_0_18px_rgba(34,211,238,0.45)] shrink-0"
+            />
             <div className="leading-none">
               <div className="flex items-center gap-1.5">
                 <span className="text-sm font-black tracking-wider text-white">BASS MASTER</span>
@@ -307,35 +307,37 @@ export default function TopBar() {
       </div>
 
       {/* Compact Floating Sub-Bar: Camera Viewpoint Quick Pills + Compact Telemetry on <xl */}
-      <div className="flex items-center gap-2 pointer-events-auto">
-        <div className="flex items-center gap-1 px-2 py-1 rounded-full bg-slate-950/70 backdrop-blur-lg border border-white/10 shadow-lg">
-          <Camera className="w-3 h-3 text-slate-400 ml-1 mr-0.5" />
-          {CAMERA_PILLS.map((cam) => {
-            const isActive = cameraPreset === cam.id;
-            return (
-              <button
-                key={cam.id}
-                onClick={() => handleCameraSelect(cam.id)}
-                className={`px-2.5 py-0.5 rounded-full text-[11px] font-semibold transition ${
-                  isActive
-                    ? 'bg-cyan-400/25 text-cyan-200 border border-cyan-400/50'
-                    : 'text-slate-400 hover:text-white hover:bg-white/10 border border-transparent'
-                }`}
-              >
-                {cam.label}
-              </button>
-            );
-          })}
-        </div>
+      {currentView !== 'stats' && (
+        <div className="flex items-center gap-2 pointer-events-auto">
+          <div className="flex items-center gap-1 px-2 py-1 rounded-full bg-slate-950/70 backdrop-blur-lg border border-white/10 shadow-lg">
+            <Camera className="w-3 h-3 text-slate-400 ml-1 mr-0.5" />
+            {CAMERA_PILLS.map((cam) => {
+              const isActive = cameraPreset === cam.id;
+              return (
+                <button
+                  key={cam.id}
+                  onClick={() => handleCameraSelect(cam.id)}
+                  className={`px-2.5 py-0.5 rounded-full text-[11px] font-semibold transition ${
+                    isActive
+                      ? 'bg-cyan-400/25 text-cyan-200 border border-cyan-400/50'
+                      : 'text-slate-400 hover:text-white hover:bg-white/10 border border-transparent'
+                  }`}
+                >
+                  {cam.label}
+                </button>
+              );
+            })}
+          </div>
 
-        {/* Compact Telemetry Pill for medium screens where xl telemetry strip is hidden */}
-        <div className="flex xl:hidden items-center gap-2.5 px-3 py-1 rounded-full bg-slate-950/70 backdrop-blur-lg border border-white/10 shadow-lg text-[11px] font-mono tabular-nums">
-          <span className="text-emerald-300 font-bold">${profile.cash.toLocaleString()}</span>
-          <span className="text-amber-300 font-bold">{profile.competition_wins}W</span>
-          <span className={`font-bold ${splColor}`}>{liveReadout.spl.toFixed(1)} dB</span>
-          <span className={`font-bold ${voltageColor}`}>{liveReadout.voltage.toFixed(1)}V</span>
+          {/* Compact Telemetry Pill for medium screens where xl telemetry strip is hidden */}
+          <div className="flex xl:hidden items-center gap-2.5 px-3 py-1 rounded-full bg-slate-950/70 backdrop-blur-lg border border-white/10 shadow-lg text-[11px] font-mono tabular-nums">
+            <span className="text-emerald-300 font-bold">${profile.cash.toLocaleString()}</span>
+            <span className="text-amber-300 font-bold">{profile.competition_wins}W</span>
+            <span className={`font-bold ${splColor}`}>{liveReadout.spl.toFixed(1)} dB</span>
+            <span className={`font-bold ${voltageColor}`}>{liveReadout.voltage.toFixed(1)}V</span>
+          </div>
         </div>
-      </div>
+      )}
     </header>
   );
 }

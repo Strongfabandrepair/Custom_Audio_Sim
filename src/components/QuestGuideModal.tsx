@@ -51,9 +51,11 @@ export default function QuestGuideModal() {
         {/* Header */}
         <div className="flex items-start justify-between gap-4 px-6 py-5 border-b border-white/10 bg-gradient-to-r from-indigo-950/70 via-slate-900 to-cyan-950/60">
           <div className="flex items-center gap-3">
-            <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-indigo-500 to-cyan-400 flex items-center justify-center shadow-lg shadow-cyan-500/20">
-              <Glasses className="w-6 h-6 text-slate-950" />
-            </div>
+            <img
+              src="/logo.png"
+              alt="Bass Master XR"
+              className="w-11 h-11 rounded-xl object-cover ring-1 ring-cyan-400/50 shadow-lg shadow-cyan-500/25 shrink-0"
+            />
             <div>
               <h2 className="text-lg font-black tracking-wide text-white">
                 Meta Quest 3 VR &amp; Passthrough MR Guide

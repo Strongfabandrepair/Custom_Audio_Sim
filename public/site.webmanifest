@@ -1,0 +1,26 @@
+{
+  "name": "Bass Master XR — 3D Car Audio & SPL Simulator",
+  "short_name": "Bass Master XR",
+  "description": "Spatial 3D Car Audio Custom Build & SPL Competition Simulator for Desktop and Meta Quest 3 WebXR.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
