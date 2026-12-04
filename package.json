@@ -1,20 +1,29 @@
 {
-  "name": "vite-react-typescript-starter",
+  "name": "bass-master-xr",
   "private": true,
-  "version": "0.0.0",
+  "version": "2.0.0",
+  "description": "Spatial 3D Car Audio Custom Build & SPL Competition Simulator with Meta Quest 3 WebXR (VR & Passthrough MR) and real-time HRTF spatial bass synthesis.",
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:quest": "node -e \"process.env.VITE_HTTPS='1'; import('child_process').then(cp => cp.spawn('npx', ['vite', '--host'], { stdio: 'inherit', shell: true }))\"",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit -p tsconfig.app.json"
   },
   "dependencies": {
+    "@react-three/drei": "^9.122.0",
+    "@react-three/fiber": "^8.18.0",
+    "@react-three/xr": "^6.6.32",
     "@supabase/supabase-js": "^2.57.4",
+    "@types/three": "^0.169.0",
+    "@vitejs/plugin-basic-ssl": "^1.2.0",
     "lucide-react": "^0.344.0",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react-dom": "^18.3.1",
+    "three": "^0.169.0",
+    "zustand": "^4.5.7"
   },
   "devDependencies": {
     "@eslint/js": "^9.9.1",
